@@ -1,0 +1,48 @@
+{
+  "name": "Smart Home Control",
+  "short_name": "SmartHome",
+  "description": "Control your home automation devices with an electronics-themed interface",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#00d4ff",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["utilities", "productivity"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9IiMwYTBhMGEiLz4KPHN2ZyB4PSI0OCIgeT0iNDgiIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMGQ0ZmYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KPHA+PHBhdGggZD0iTTEzIDJ2MyIvPjwvcD4KPHA+PHBhdGggZD0iTTMgMTNoMyIvPjwvcD4KPHA+PHBhdGggZD0iTTEwIDIydi0zIi8+PC9wPgo8cD48cGF0aCBkPSJtNCAzIDMgMyIvPjwvcD4KPHA+PHBhdGggZD0ibTIwIDMtMyAzIi8+PC9wPgo8cD48cGF0aCBkPSJtNCAyMSAzLTMiLz48L3A+CjxwPjxwYXRoIGQ9Im0yMSAxMy0zIDMiLz48L3A+CjxwPjxwYXRoIGQ9Im0yMCAxOC0zLTMiLz48L3A+CjxwPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjMiLz48L3A+Cjwvc3ZnPgo8L3N2Zz4K",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iNjQiIGZpbGw9IiMwYTBhMGEiLz4KPHN2ZyB4PSIxMjgiIHk9IjEyOCIgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyNTYiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDBkNGZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CjxwPjxwYXRoIGQ9Ik0xMyAydjMiLz48L3A+CjxwPjxwYXRoIGQ9Ik0zIDEzaDMiLz48L3A+CjxwPjxwYXRoIGQ9Ik0xMCAyMnYtMyIvPjwvcD4KPHA+PHBhdGggZD0ibTQgMyAzIDMiLz48L3A+CjxwPjxwYXRoIGQ9Im0yMCAzLTMgMyIvPjwvcD4KPHA+PHBhdGggZD0ibTQgMjEgMy0zIi8+PC9wPgo8cD48cGF0aCBkPSJtMjEgMTMtMyAzIi8+PC9wPgo8cD48cGF0aCBkPSJtMjAgMTgtMy0zIi8+PC9wPgo8cD48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIzIi8+PC9wPgo8L3N2Zz4KPC9zdmc+Cg==",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIwIiBoZWlnaHQ9IjU2OCIgdmlld0JveD0iMCAwIDMyMCA1NjgiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIzMjAiIGhlaWdodD0iNTY4IiBmaWxsPSIjMGEwYTBhIi8+CjxyZWN0IHg9IjIwIiB5PSIyMCIgd2lkdGg9IjI4MCIgaGVpZ2h0PSI4MCIgcng9IjEyIiBmaWxsPSIjMTUxNTE1IiBzdHJva2U9IiMyYTJhMmEiLz4KPHN2ZyB4PSIzMCIgeT0iNDAiIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMGQ0ZmYiIHN0cm9rZS13aWR0aD0iMiI+CjxwYXRoIGQ9Ik0xMyAydjMiLz4KPHA+PGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMyIvPjwvcD4KPC9zdmc+Cjx0ZXh0IHg9IjY0IiB5PSI1OCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiNmZmZmZmYiPkNvbnRyb2w8L3RleHQ+CjxyZWN0IHg9IjIwIiB5PSIxMjAiIHdpZHRoPSIxMzAiIGhlaWdodD0iMTQwIiByeD0iMTIiIGZpbGw9IiMxYTFhMWEiIHN0cm9rZT0iIzJhMmEyYSIvPgo8cmVjdCB4PSIxNzAiIHk9IjEyMCIgd2lkdGg9IjEzMCIgaGVpZ2h0PSIxNDAiIHJ4PSIxMiIgZmlsbD0iIzFhMWExYSIgc3Ryb2tlPSIjMDBmZjg4Ii8+CjxyZWN0IHg9IjIwIiB5PSIyODAiIHdpZHRoPSIxMzAiIGhlaWdodD0iMTQwIiByeD0iMTIiIGZpbGw9IiMxYTFhMWEiIHN0cm9rZT0iIzJhMmEyYSIvPgo8cmVjdCB4PSIxNzAiIHk9IjI4MCIgd2lkdGg9IjEzMCIgaGVpZ2h0PSIxNDAiIHJ4PSIxMiIgZmlsbD0iIzFhMWExYSIgc3Ryb2tlPSIjMmEyYTJhIi8+Cjx0ZXh0IHg9IjMwIiB5PSIxNDAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmaWxsPSIjYjBiMGIwIj5MaXZpbmcgUm9vbTwvdGV4dD4KPHR4dCB4PSIxODAiIHk9IjE0MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiNiMGIwYjAiPkJlZHJvb208L3RleHQ+CjxyZWN0IHg9Ijc1IiB5PSIyMDAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxMiIgcng9IjYiIGZpbGw9IiMzMzMzMzMiLz4KPHJlY3QgeD0iMjI1IiB5PSIyMDAiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxMiIgcng9IjYiIGZpbGw9IiMwMGZmODgiLz4KPGNpcmNsZSBjeD0iMjM2IiBjeT0iMjA2IiByPSI0IiBmaWxsPSIjZmZmZmZmIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMCwwKSIvPgo8L3N2Zz4K",
+      "sizes": "320x568",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Toggle All Lights",
+      "short_name": "All Lights",
+      "description": "Toggle all connected lights",
+      "url": "/?action=toggle-all",
+      "icons": [
+        {
+          "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgdmlld0JveD0iMCAwIDE5MiAxOTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTIiIGhlaWdodD0iMTkyIiByeD0iMjQiIGZpbGw9IiMwYTBhMGEiLz4KPHN2ZyB4PSI0OCIgeT0iNDgiIHdpZHRoPSI5NiIgaGVpZ2h0PSI5NiIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMGZmODgiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KPHA+PHBhdGggZD0iTTEzIDJ2MyIvPjwvcD4KPHA+PHBhdGggZD0iTTMgMTNoMyIvPjwvcD4KPHA+PHBhdGggZD0iTTEwIDIydi0zIi8+PC9wPgo8cD48cGF0aCBkPSJtNCAzIDMgMyIvPjwvcD4KPHA+PHBhdGggZD0ibTIwIDMtMyAzIi8+PC9wPgo8cD48cGF0aCBkPSJtNCAyMSAzLTMiLz48L3A+CjxwPjxwYXRoIGQ9Im0yMSAxMy0zIDMiLz48L3A+CjxwPjxwYXRoIGQ9Im0yMCAxOC0zLTMiLz48L3A+CjxwPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjMiLz48L3A+Cjwvc3ZnPgo8L3N2Zz4K",
+          "sizes": "192x192",
+          "type": "image/svg+xml"
+        }
+   ]
+}
+]
+}

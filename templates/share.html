@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shared Smart Home Control</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta name="theme-color" content="#000000">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header with circuit board pattern -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="app-title">
+                    <i data-feather="share-2" class="app-icon"></i>
+                    <h1>Shared Control</h1>
+                </div>
+                <div class="shared-badge">
+                    <i data-feather="users"></i>
+                    <span>Shared View</span>
+                </div>
+            </div>
+            <div class="circuit-pattern"></div>
+        </header>
+
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div class="status-item">
+                <i data-feather="wifi" class="status-icon"></i>
+                <span>Connected</span>
+            </div>
+            <div class="status-item">
+                <i data-feather="home" class="status-icon"></i>
+                <span id="activeCount">0</span>
+                <span>Active</span>
+            </div>
+            <div class="status-item">
+                <i data-feather="eye" class="status-icon"></i>
+                <span>Views: {{ shared_data.access_count }}</span>
+            </div>
+        </div>
+
+        <!-- Device Grid -->
+        <main class="device-grid">
+            <div class="device-card" data-device="light">
+                <div class="device-header">
+                    <i data-feather="zap" class="device-icon"></i>
+                    <span class="device-name">Light Bulb</span>
+                </div>
+                <div class="device-control">
+                    <button class="light-switch" data-device="light" title="Toggle Light">
+                        <div class="switch-track">
+                            <div class="switch-thumb"></div>
+                        </div>
+                        <div class="switch-glow"></div>
+                    </button>
+                    <div class="device-status">
+                        <span class="status-text">OFF</span>
+                        <div class="status-led"></div>
+                    </div>
+                </div>
+                <div class="circuit-trace"></div>
+            </div>
+        </main>
+
+        <!-- Toast Notification -->
+        <div class="toast" id="toast">
+            <i data-feather="check"></i>
+            <span>Device updated!</span>
+        </div>
+    </div>
+
+    <script>
+        // Set share ID for shared view
+        window.shareId = '{{ share_id }}';
+    </script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>

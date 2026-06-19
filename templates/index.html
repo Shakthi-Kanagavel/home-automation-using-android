@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Home Control</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="manifest" href="/static/manifest.webmanifest">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header with circuit board pattern -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="app-title">
+                    <i data-feather="zap" class="app-icon"></i>
+                    <h1>Smart Home</h1>
+                </div>
+                <button class="share-btn" id="shareBtn">
+                    <i data-feather="share-2"></i>
+                    <span>Share</span>
+                </button>
+            </div>
+            <div class="circuit-pattern"></div>
+        </header>
+
+        <!-- Status Bar -->
+        <div class="status-bar">
+            <div class="status-item">
+                <i data-feather="wifi" class="status-icon"></i>
+                <span>Connected</span>
+            </div>
+            <div class="status-item">
+                <i data-feather="home" class="status-icon"></i>
+                <span id="activeCount">0</span>
+                <span>Active</span>
+            </div>
+        </div>
+
+        <!-- Device Grid -->
+        <main class="device-grid">
+            <div class="device-card" data-device="light">
+                <div class="device-header">
+                    <i data-feather="zap" class="device-icon"></i>
+                    <span class="device-name">Light Bulb</span>
+                </div>
+                <div class="device-control">
+                    <button class="light-switch" data-device="light" title="Toggle Light">
+                        <div class="switch-track">
+                            <div class="switch-thumb"></div>
+                        </div>
+                        <div class="switch-glow"></div>
+                    </button>
+                    <div class="device-status">
+                        <span class="status-text">OFF</span>
+                        <div class="status-led"></div>
+                    </div>
+                </div>
+                <div class="circuit-trace"></div>
+            </div>
+        </main>
+
+        <!-- Share Modal -->
+        <div class="modal-overlay" id="shareModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Share Control Link</h2>
+                    <button class="modal-close" id="closeModal" title="Close">
+                        <i data-feather="x"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <p>Generate a shareable link to allow others to control your devices:</p>
+                    <div class="share-link-container">
+                        <input type="text" id="shareLink" readonly placeholder="Generating link...">
+                        <button class="copy-btn" id="copyBtn" title="Copy to Clipboard">
+                            <i data-feather="copy"></i>
+                        </button>
+                    </div>
+                    <div class="share-info">
+                        <i data-feather="info"></i>
+                        <span>This link will reflect your current device states</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Toast Notification -->
+        <div class="toast" id="toast">
+            <i data-feather="check"></i>
+            <span>Link copied to clipboard!</span>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
